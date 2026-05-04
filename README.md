@@ -1,6 +1,6 @@
-Nombre: Ramiro
-Apellido: Gomez
-Comisión: K1027
+Nombre: Ramiro  
+Apellido: Gomez  
+Comisión: K1027  
 
 Salida de g++ --version:
 
